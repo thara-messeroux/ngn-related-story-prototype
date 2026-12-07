@@ -1,29 +1,52 @@
-# NUEAC-429 — Related story block, the two arms
+# Related story block, two ways
 
-A rapid prototype of an Adobe Target A/B test on Northeastern Global News.
+Northeastern Global News puts a related story in the middle of every article.
+Today it is one line of grey text. Here is the same story as a photograph.
+
+![Before and after on the whale article: a line of grey text, then a photograph card badged RELATED at the same depth](img/09-whale-composite-desktop.png)
 
 **[Open the prototype](https://thara-messeroux.github.io/ngn-related-story-prototype/)**
 
-The related-story block with the best reach on an NGN article is a single line
-of grey text in the body of the story. Experience B gives that line a
-photograph, badged **RELATED**, floated right with the body text wrapping
-around it, and changes nothing else — not the slot, not the depth, not which
-story it points at.
+## What changed
 
-| | Arm A, today | Arm B, the card |
+Only the look. The card sits in the same slot, at the same point in the page,
+and points at the same story. Nothing about the recommendation moves.
+
+It is also not a new design. The block's own stylesheet already ships this card
+for left and right aligned blocks. No new component, one new CSS rule.
+
+| Width | Today | The card |
 | --- | --- | --- |
-| Desktop, 1440 | 700 × 53 at 4.4% | 400 × 329 at 4.4% |
-| iPad, 768 | 700 × 53 at 13.6% | 400 × 329 at 13.5% |
-| Galaxy S, 360 | 328 × 72 at 10.4% | 328 × 322 at 10.2% |
+| Desktop, 1440 | 700 × 53, at 4.4% down the page | 400 × 329, at 4.4% |
+| iPad, 768 | 700 × 53, at 13.6% | 400 × 329, at 13.5% |
+| Galaxy S, 360 | 328 × 72, at 10.4% | 328 × 322, at 10.2% |
 
-Measured on *How to speak whale*, the story this block's own Related link
-points at.
+Measured on *How to speak whale*, which is the story this block's own Related
+link already points at.
+
+## In the column
+
+The card floats right, so the article text wraps around it instead of being
+pushed down the page. On a phone it drops the float and fills the column.
+
+![The card floated right in the article column, with the body text wrapping around it](img/08-whale-desktop-after-zoomed-out.png)
+
+<table>
+<tr>
+<td width="50%"><img src="img/09-whale-composite-ipad.png" alt="The same before and after at tablet width"></td>
+<td width="50%"><img src="img/09-whale-composite-galaxy-s.png" alt="The same before and after at phone width, where the card fills the column"></td>
+</tr>
+<tr>
+<td>iPad, 768</td>
+<td>Galaxy S, 360</td>
+</tr>
+</table>
 
 ## What these pages are
 
 Short excerpts from two published Northeastern Global News stories, linked back
-to the full articles, shown only to place the block in a real column. Arm B is
-rendered locally: the live site does not serve it. The pages carry `noindex`.
-Nothing here is a live Northeastern page.
+to the originals, with just enough around them to put the block in a real
+column. The card version is rendered locally. The live site does not serve it.
+Every page is marked `noindex`.
 
 Screenshots taken with Playwright at 360, 768 and 1440.
