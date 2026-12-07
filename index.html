@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>NUEAC-429 — Related story block, the two arms</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+ :root{--red:#c8102e;--ink:#222;--body:#4b4b4b;--line:#c6c6c6;--grey:#757575}
+ *{box-sizing:border-box}
+ body{font-family:Lato,system-ui,sans-serif;margin:0;color:var(--body);line-height:1.6;background:#fff}
+ .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+ header{border-bottom:1px solid var(--line);padding:18px 0;margin-bottom:40px}
+ header .wrap{display:flex;align-items:baseline;gap:14px}
+ .logo{font-weight:900;font-size:14px;letter-spacing:.02em;text-transform:uppercase;color:var(--red)}
+ .tag{font-size:12px;color:var(--grey);letter-spacing:.08em;text-transform:uppercase}
+ h1{font-family:"Iowan Old Style",Palatino,Georgia,serif;font-weight:400;font-size:clamp(30px,5vw,44px);
+   line-height:1.1;color:var(--ink);margin:0 0 14px;max-width:18ch}
+ .dek{font-size:19px;max-width:62ch;margin:0 0 34px}
+ h2{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);
+   margin:52px 0 16px;padding-top:14px;border-top:2px solid var(--ink)}
+ .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px;margin-bottom:10px}
+ .fact{border-top:3px solid var(--red);padding-top:12px}
+ .fact b{display:block;font-size:30px;color:var(--ink);font-variant-numeric:tabular-nums}
+ .fact span{font-size:13px;color:var(--grey);display:block;margin-top:5px}
+ .arms{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+ .arm{border:1px solid var(--line);border-radius:13px;padding:20px;display:flex;flex-direction:column;gap:12px}
+ .arm.b{border:2px solid var(--red)}
+ .arm .lbl{font-size:11px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--grey)}
+ .arm.b .lbl{color:var(--red)}
+ .arm h3{font-family:"Iowan Old Style",Palatino,Georgia,serif;font-weight:400;font-size:25px;margin:0;color:var(--ink)}
+ .arm p{margin:0;font-size:15px}
+ .arm img{width:100%;border:1px solid var(--line);border-radius:8px}
+ .arm a.go{margin-top:auto;display:block;text-align:center;text-decoration:none;font-weight:700;font-size:12px;
+   letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--ink);padding:13px;border-radius:4px}
+ .arm.b a.go{background:var(--red)}
+ table{border-collapse:collapse;width:100%;font-size:14px}
+ th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+ th{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--grey)}
+ td.n{text-align:right;font-variant-numeric:tabular-nums}
+ .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+ .shot figcaption{font-size:12px;color:var(--grey);margin-top:7px}
+ .shot img{width:100%;border:1px solid var(--line);border-radius:6px}
+ .note{font-size:13px;color:var(--grey);max-width:70ch;line-height:1.55}
+ footer{margin-top:64px;border-top:1px solid var(--line);padding:24px 0 48px}
+ @media(max-width:760px){.arms{grid-template-columns:1fr}}
+</style></head><body>
+<header><div class="wrap"><span class="logo">Northeastern Global News</span><span class="tag">NUEAC-429</span></div></header>
+<div class="wrap">
+  <h1>Related story block: the two arms</h1>
+  <p class="dek">An A/B test on the one related-story unit most readers actually reach.
+  Everything below is measured on live pages, not estimated.</p>
+
+  <h2>Why</h2>
+  <p class="note">An article carries twelve related links across three blocks. The one with the best
+  reach is a single line of grey text in the body of the story. This test gives that line a photograph
+  and changes nothing else: not where it sits, not how far down the page it starts, not which story it
+  points at.</p>
+  <p class="note" style="margin-top:10px">The engagement figures behind the choice are internal and are
+  not reproduced here.</p>
+
+  <h2>The two arms</h2>
+  <div class="arms">
+    <div class="arm">
+      <span class="lbl">Arm A &middot; control, today</span>
+      <h3>The text line</h3>
+      <img src="img/05-whale-desktop-before-zoomed-in.png" alt="A dashed rule above and below a line of grey text reading Related, then a headline">
+      <p>700 &times; 53 on desktop. What every article shows now.</p>
+      <a class="go" href="whale-a.html">See it in the whale story</a>
+    </div>
+    <div class="arm b">
+      <span class="lbl">Arm B &middot; treatment</span>
+      <h3>The card</h3>
+      <img src="img/07-whale-desktop-after-zoomed-in.png" alt="A photograph badged Related, with the headline in white over a dark gradient at its foot">
+      <p>400 &times; 329, floated right, text wrapping around it, badged <b>Related</b> so it is never mistaken for the article's own photograph.</p>
+      <a class="go" href="whale-b.html">See it in the whale story</a>
+    </div>
+  </div>
+
+  <h2>Side by side, three widths</h2>
+  <p class="note" style="margin-bottom:12px">Measured on <b>How to speak whale</b>, the story this block's own Related link points at. Page depth is Arm A / Arm B.</p>
+  <table>
+    <tr><th>Device</th><th class="n">Arm A</th><th class="n">Arm B</th><th class="n">Page depth</th></tr>
+    <tr><td>Desktop, 1440</td><td class="n">700 &times; 53</td><td class="n">400 &times; 329</td><td class="n">4.4% / 4.4%</td></tr>
+    <tr><td>iPad, 768</td><td class="n">700 &times; 53</td><td class="n">400 &times; 329</td><td class="n">13.6% / 13.5%</td></tr>
+    <tr><td>Galaxy S, 360</td><td class="n">328 &times; 72</td><td class="n">328 &times; 322</td><td class="n">10.4% / 10.2%</td></tr>
+  </table>
+  <p class="note" style="margin-top:12px">Both arms start at the same point on the page, within 0.2 of a
+  percentage point at every width. That is what lets the impression be counted when a reader reaches the block.</p>
+
+  <h2>In the page</h2>
+  <div class="shots">
+    <figure class="shot"><img src="img/06-whale-desktop-before-zoomed-out.png" alt="The article at desktop width with the text line outlined in red">
+      <figcaption>Arm A, desktop. Outlined red.</figcaption></figure>
+    <figure class="shot"><img src="img/08-whale-desktop-after-zoomed-out.png" alt="The same article with the photograph card outlined in green and text wrapping beside it">
+      <figcaption>Arm B, desktop. Outlined green.</figcaption></figure>
+    <figure class="shot"><img src="img/05-whale-galaxy-s-before-zoomed-in.png" alt="The text line on a phone">
+      <figcaption>Arm A, Galaxy S at 360.</figcaption></figure>
+    <figure class="shot"><img src="img/07-whale-galaxy-s-after-zoomed-in.png" alt="The card stacked full width on a phone">
+      <figcaption>Arm B, Galaxy S at 360.</figcaption></figure>
+  </div>
+
+  <h2>See both arms in a story</h2>
+  <table>
+    <tr><th>Story</th><th>Arm A, today</th><th>Arm B, the card</th></tr>
+    <tr><td>Cotton candy lobster<br><span style="font-size:12px;color:var(--grey)">an ordinary article</span></td>
+      <td><a href="lobster-a.html">open</a></td><td><a href="lobster-b.html">open</a></td></tr>
+    <tr><td>How to speak whale<br><span style="font-size:12px;color:var(--grey)">a scrollytelling feature, 1 of 21</span></td>
+      <td><a href="whale-a.html">open</a></td><td><a href="whale-b.html">open</a></td></tr>
+  </table>
+
+  <h2>What is still open</h2>
+  <p class="note">Whether the test may use the archive as well as new stories. It does not need an
+  editor's pick to compare against, unlike the test already running on this block. New stories alone need
+  34 days to detect a 30% lift; with the archive, about ten.</p>
+
+  <footer><p class="note">Screenshots taken with Playwright at 360, 768 and 1440. The two story pages are
+  short excerpts, linked back to the full articles on Northeastern Global News, shown only to place the
+  block in a real column. Built for NUEAC-429.</p></footer>
+</div>
+</body></html>
