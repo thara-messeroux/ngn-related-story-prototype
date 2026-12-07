@@ -29,7 +29,7 @@ link already points at.
 The card floats right, so the article text wraps around it instead of being
 pushed down the page. On a phone it drops the float and fills the column.
 
-![The card floated right in the article column, with the body text wrapping around it](img/08-whale-desktop-after-zoomed-out.png)
+![The whale story before and after in context: the line of text, then the card floated right with paragraphs wrapping beside it](img/15-whale-in-context.png)
 
 <table>
 <tr>
