@@ -1,6 +1,6 @@
 # Related story block, two ways
 
-Northeastern Global News puts a related story in the middle of every article. Right now it's a line of grey text. This prototype shows what it would look like as a card with a photograph.
+Every Northeastern Global News article has a related story in the middle. Right now, it's a line of grey text. What if we showed it as a photo card instead?
 
 **[Open the prototype](https://thara-messeroux.github.io/ngn-related-story-prototype/)** · **[Browse all 24 screenshots](img/)**
 
@@ -13,9 +13,7 @@ Northeastern Global News puts a related story in the middle of every article. Ri
 
 ## What changed
 
-It's just a visual change.
-
-The block stays where it is in the article and still links to the same story. We already have this card in the block's stylesheet, so there's no need for a new component. The change takes one new CSS rule.
+Just the look. The story and its placement stay the same. We're using a card that's already styled in the block's stylesheet. No new component. One new CSS rule.
 
 | Width | Today | The card |
 | --- | --- | --- |
@@ -25,7 +23,7 @@ The block stays where it is in the article and still links to the same story. We
 
 ## In the article
 
-The card floats to the right with the article text wrapping around it. On a phone it fills the column.
+Text wraps around the card on the right, the way it would around any floated image in a story. On phones the card takes the full column.
 
 ![The whale story before and after in context: the line of text, then the card floated right with paragraphs wrapping beside it](img/15-whale-in-context.png)
 
@@ -42,9 +40,7 @@ The card floats to the right with the article text wrapping around it. On a phon
 
 ## The screenshots
 
-[All 24 are in `img/`](img/). They were taken with Playwright at 360, 768 and 1440.
-
-If you're looking for a particular one, the filename gives you the number, the story (`whale` or `lobster`) and the width (`desktop`, `ipad` or `galaxy-s`). Here's what the numbers mean:
+[All 24 are in `img/`](img/), taken with Playwright at 360, 768 and 1440. Each filename tells you the number, the story and the width.
 
 | Number | What it shows |
 | --- | --- |
@@ -54,6 +50,8 @@ If you're looking for a particular one, the filename gives you the number, the s
 | `09`, `14` | Before over after, measured |
 | `15` | Before over after, in the article column |
 
+Stories are `whale` and `lobster`. Widths are `desktop`, `ipad` and `galaxy-s`.
+
 ## What these pages are
 
-Short excerpts from two published Northeastern Global News stories, linked back to the originals, with just enough around them to put the block in a real column. The card version is rendered locally. The live site does not serve it. Every page is marked `noindex`.
+These pages use short excerpts from two published Northeastern Global News stories, linked back to the originals, so you can see the block sitting in a real article column rather than on a blank page. The card is rendered locally. The live site doesn't serve it. Every page is marked `noindex`.
