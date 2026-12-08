@@ -11,17 +11,13 @@ Today it is one line of grey text. Here is the same story as a photograph.
 | How to speak whale | [whale-a](https://thara-messeroux.github.io/ngn-related-story-prototype/whale-a.html) | [whale-b](https://thara-messeroux.github.io/ngn-related-story-prototype/whale-b.html) |
 | The blue lobster | [lobster-a](https://thara-messeroux.github.io/ngn-related-story-prototype/lobster-a.html) | [lobster-b](https://thara-messeroux.github.io/ngn-related-story-prototype/lobster-b.html) |
 
-## Before and after
-
 ![Before and after on the whale article: a line of grey text, then a photograph card badged RELATED at the same depth](img/09-whale-composite-desktop.png)
 
 ## What changed
 
-Only the look. The card sits in the same slot, at the same point in the page,
-and points at the same story. Nothing about the recommendation moves.
-
-It is also not a new design. The block's own stylesheet already ships this card
-for left and right aligned blocks. No new component, one new CSS rule.
+Only the look. Same slot, same point in the page, same story. The block's own
+stylesheet already ships this card, so there is no new component and one new
+CSS rule.
 
 | Width | Today | The card |
 | --- | --- | --- |
@@ -29,14 +25,10 @@ for left and right aligned blocks. No new component, one new CSS rule.
 | iPad, 768 | 700 × 53, at 13.6% | 400 × 329, at 13.5% |
 | Galaxy S, 360 | 328 × 72, at 10.4% | 328 × 322, at 10.2% |
 
-Measured on *How to speak whale*, which is the story this block's own Related
-link already points at.
-
 ## In the article
 
-On desktop and tablet the card floats right, so the article text wraps around it
-instead of being pushed down the page. On a phone it drops the float and fills
-the column.
+The card floats right and the text wraps around it. On a phone it fills the
+column.
 
 ![The whale story before and after in context: the line of text, then the card floated right with paragraphs wrapping beside it](img/15-whale-in-context.png)
 
@@ -54,18 +46,17 @@ the column.
 ## The screenshots
 
 [All 24 are in `img/`](img/), taken with Playwright at 360, 768 and 1440.
-Each filename is a number, a story and a width.
+Filenames are a number, a story and a width.
 
 | Number | What it shows |
 | --- | --- |
-| `05`, `10` | Before, close up on the block |
-| `07`, `12` | After, close up on the card |
+| `05`, `10` | Before, close up |
+| `07`, `12` | After, close up |
 | `06`, `08`, `11`, `13` | The whole page |
-| `09`, `14` | Before over after, with the measurements |
-| `15` | Before over after, inside the article column |
+| `09`, `14` | Before over after, measured |
+| `15` | Before over after, in the article column |
 
-Stories are `whale` and `lobster`. Widths are `desktop` for 1440, `ipad` for
-768 and `galaxy-s` for 360.
+Stories are `whale` and `lobster`. Widths are `desktop`, `ipad` and `galaxy-s`.
 
 ## What these pages are
 
