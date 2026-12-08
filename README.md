@@ -17,9 +17,9 @@ Just the look. The story and its placement stay the same. We're using a card tha
 
 | Width | Today | The card |
 | --- | --- | --- |
-| Desktop, 1440 | 700 × 53, at 4.4% down the page | 400 × 329, at 4.4% |
-| iPad, 768 | 700 × 53, at 13.6% | 400 × 329, at 13.5% |
-| Galaxy S, 360 | 328 × 72, at 10.4% | 328 × 322, at 10.2% |
+| Desktop, 1440 | 700 × 53, at 4.3% down the page | 400 × 267, at 4.3% |
+| iPad, 768 | 700 × 53, at 13.5% | 400 × 267, at 13.4% |
+| Galaxy S, 360 | 328 × 72, at 11.7% | 328 × 266, at 11.6% |
 
 ## In the article
 
