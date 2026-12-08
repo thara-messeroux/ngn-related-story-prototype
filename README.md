@@ -3,9 +3,17 @@
 Northeastern Global News puts a related story in the middle of every article.
 Today it is one line of grey text. Here is the same story as a photograph.
 
-![Before and after on the whale article: a line of grey text, then a photograph card badged RELATED at the same depth](img/09-whale-composite-desktop.png)
-
 **[Open the prototype](https://thara-messeroux.github.io/ngn-related-story-prototype/)**
+· **[Browse all 24 screenshots](img/)**
+
+| Story | Today | The card |
+| --- | --- | --- |
+| How to speak whale | [whale-a](https://thara-messeroux.github.io/ngn-related-story-prototype/whale-a.html) | [whale-b](https://thara-messeroux.github.io/ngn-related-story-prototype/whale-b.html) |
+| The blue lobster | [lobster-a](https://thara-messeroux.github.io/ngn-related-story-prototype/lobster-a.html) | [lobster-b](https://thara-messeroux.github.io/ngn-related-story-prototype/lobster-b.html) |
+
+## Before and after
+
+![Before and after on the whale article: a line of grey text, then a photograph card badged RELATED at the same depth](img/09-whale-composite-desktop.png)
 
 ## What changed
 
@@ -24,10 +32,11 @@ for left and right aligned blocks. No new component, one new CSS rule.
 Measured on *How to speak whale*, which is the story this block's own Related
 link already points at.
 
-## In the column
+## In the article
 
-The card floats right, so the article text wraps around it instead of being
-pushed down the page. On a phone it drops the float and fills the column.
+On desktop and tablet the card floats right, so the article text wraps around it
+instead of being pushed down the page. On a phone it drops the float and fills
+the column.
 
 ![The whale story before and after in context: the line of text, then the card floated right with paragraphs wrapping beside it](img/15-whale-in-context.png)
 
@@ -42,11 +51,25 @@ pushed down the page. On a phone it drops the float and fills the column.
 </tr>
 </table>
 
+## The screenshots
+
+[All 24 are in `img/`](img/), taken with Playwright at 360, 768 and 1440.
+Each filename is a number, a story and a width.
+
+| Number | What it shows |
+| --- | --- |
+| `05`, `10` | Before, close up on the block |
+| `07`, `12` | After, close up on the card |
+| `06`, `08`, `11`, `13` | The whole page |
+| `09`, `14` | Before over after, with the measurements |
+| `15` | Before over after, inside the article column |
+
+Stories are `whale` and `lobster`. Widths are `desktop` for 1440, `ipad` for
+768 and `galaxy-s` for 360.
+
 ## What these pages are
 
 Short excerpts from two published Northeastern Global News stories, linked back
 to the originals, with just enough around them to put the block in a real
 column. The card version is rendered locally. The live site does not serve it.
 Every page is marked `noindex`.
-
-Screenshots taken with Playwright at 360, 768 and 1440.
