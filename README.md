@@ -1,10 +1,8 @@
 # Related story block, two ways
 
-Northeastern Global News puts a related story in the middle of every article.
-Today it is one line of grey text. Here is the same story as a photograph.
+Northeastern Global News puts a related story in the middle of every article. Right now it's a line of grey text. This prototype shows what it would look like as a card with a photograph.
 
-**[Open the prototype](https://thara-messeroux.github.io/ngn-related-story-prototype/)**
-· **[Browse all 24 screenshots](img/)**
+**[Open the prototype](https://thara-messeroux.github.io/ngn-related-story-prototype/)** · **[Browse all 24 screenshots](img/)**
 
 | Story | Today | The card |
 | --- | --- | --- |
@@ -15,9 +13,9 @@ Today it is one line of grey text. Here is the same story as a photograph.
 
 ## What changed
 
-Only the look. Same slot, same point in the page, same story. The block's own
-stylesheet already ships this card, so there is no new component and one new
-CSS rule.
+It's just a visual change.
+
+The block stays where it is in the article and still links to the same story. We already have this card in the block's stylesheet, so there's no need for a new component. The change takes one new CSS rule.
 
 | Width | Today | The card |
 | --- | --- | --- |
@@ -27,8 +25,7 @@ CSS rule.
 
 ## In the article
 
-The card floats right and the text wraps around it. On a phone it fills the
-column.
+The card floats to the right with the article text wrapping around it. On a phone it fills the column.
 
 ![The whale story before and after in context: the line of text, then the card floated right with paragraphs wrapping beside it](img/15-whale-in-context.png)
 
@@ -45,8 +42,9 @@ column.
 
 ## The screenshots
 
-[All 24 are in `img/`](img/), taken with Playwright at 360, 768 and 1440.
-Filenames are a number, a story and a width.
+[All 24 are in `img/`](img/). They were taken with Playwright at 360, 768 and 1440.
+
+If you're looking for a particular one, the filename gives you the number, the story (`whale` or `lobster`) and the width (`desktop`, `ipad` or `galaxy-s`). Here's what the numbers mean:
 
 | Number | What it shows |
 | --- | --- |
@@ -56,11 +54,6 @@ Filenames are a number, a story and a width.
 | `09`, `14` | Before over after, measured |
 | `15` | Before over after, in the article column |
 
-Stories are `whale` and `lobster`. Widths are `desktop`, `ipad` and `galaxy-s`.
-
 ## What these pages are
 
-Short excerpts from two published Northeastern Global News stories, linked back
-to the originals, with just enough around them to put the block in a real
-column. The card version is rendered locally. The live site does not serve it.
-Every page is marked `noindex`.
+Short excerpts from two published Northeastern Global News stories, linked back to the originals, with just enough around them to put the block in a real column. The card version is rendered locally. The live site does not serve it. Every page is marked `noindex`.
