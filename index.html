@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>NUEAC-429 — Related story block, the two arms</title>
+<title>NUEAC-429 — Related story block, three directions</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
@@ -48,9 +48,11 @@
 </style></head><body>
 <header><div class="wrap"><span class="logo">Northeastern Global News</span><span class="tag">NUEAC-429</span></div></header>
 <div class="wrap">
-  <h1>Related story block: the two arms</h1>
-  <p class="dek">An A/B test on the one related-story unit most readers actually reach.
-  Everything below is measured on live pages, not estimated.</p>
+  <h1>Related story block:<br>three directions</h1>
+  <p class="dek">A test on the one related-story unit most readers actually reach. The photograph card
+  can be drawn three ways, and the team picks one before it runs. Shown on the monarch butterfly story,
+  whose long headline and bright photograph are the hard case. Everything below is measured on live
+  pages, not estimated.</p>
 
   <h2>Why</h2>
   <p class="note">An article carries twelve related links across three blocks. The one with the best
@@ -60,25 +62,125 @@
   <p class="note" style="margin-top:10px">The engagement figures behind the choice are internal and are
   not reproduced here.</p>
 
-  <h2>The two arms</h2>
+  <h2>Today, and what replaces it</h2>
   <div class="arms">
     <div class="arm">
-      <span class="lbl">Arm A &middot; control, today</span>
+      <span class="lbl">Today &middot; the control</span>
       <h3>The text line</h3>
       <img src="img/05-whale-desktop-before-zoomed-in.png" alt="A dashed rule above and below a line of grey text reading Related, then a headline">
-      <p>700 &times; 53 on desktop. What every article shows now.</p>
+      <p>700 &times; 53 on desktop. What every article shows now, and what the card is measured against.</p>
       <a class="go" href="whale-a.html">See it in the whale story</a>
     </div>
     <div class="arm b">
-      <span class="lbl">Arm B &middot; treatment</span>
-      <h3>The card</h3>
-      <img src="img/07-whale-desktop-after-zoomed-in.png" alt="A photograph badged Related, with the headline in white over a dark gradient at its foot">
-      <p>400 &times; 329, floated right, text wrapping around it, badged <b>Related</b> so it is never mistaken for the article's own photograph.</p>
-      <a class="go" href="whale-b.html">See it in the whale story</a>
+      <span class="lbl">The card &middot; drawn three ways</span>
+      <h3>The photograph card</h3>
+      <img src="img/directions/monarch-card-b-desktop.png" alt="The butterfly photograph badged Related, with its headline on a black panel beneath the picture">
+      <p>Same story, same place in the article, same link. Only the look changes. One drawing of it has
+      already been ruled out on the evidence below; two are still live.</p>
+      <a class="go" href="#directions">See how it was chosen</a>
     </div>
   </div>
 
-  <h2>Before and after, side by side</h2>
+  <h2 id="directions">What review ruled out</h2>
+  <p class="note" style="margin-bottom:14px">The card was first drawn with the headline on the
+  photograph. Review raised two risks with that, and testing it on the hard story settled it. Shown on
+  <b>The monarch butterfly's 'great procession' is happening overhead</b>, whose related headline runs
+  to four lines and whose photograph is bright.</p>
+  <div style="border:1px solid var(--line);border-radius:13px;padding:20px;display:grid;
+    grid-template-columns:360px 1fr;gap:24px;align-items:start;margin-bottom:26px">
+    <div>
+      <img src="img/directions/monarch-card-a-desktop.png" style="width:100%;border:1px solid var(--line);border-radius:8px" alt="A four-line headline in white filling the lower three quarters of the butterfly photograph, with the butterfly almost entirely hidden behind the dark gradient">
+    </div>
+    <div>
+      <span class="lbl" style="color:var(--red)">Ruled out &middot; headline on the photo</span>
+      <h3 style="font-family:'Iowan Old Style',Palatino,Georgia,serif;font-weight:400;font-size:25px;margin:6px 0 10px">The photograph disappears</h3>
+      <p style="margin:0 0 10px;font-size:15px">Nothing overflows. The headline is pinned to the foot of
+      the card and every line lands on the image, which is what the earlier fix was for. The problem is
+      what that costs: the backdrop needed to keep the text readable covers <b>74% of the photograph</b>
+      on this story, and the butterfly is not visible at all.</p>
+      <p style="margin:0;font-size:15px">A card whose photograph cannot be seen is a text link with
+      extra height. On the whale story, whose headline is two lines, the same treatment covers 49% and
+      looks fine, which is why one story was not enough to catch this.</p>
+      <a class="go" style="margin-top:14px;display:inline-block;padding:10px 18px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;border-radius:7px" href="monarch-a.html">See it in the story</a>
+    </div>
+  </div>
+
+  <h2>The two that survive</h2>
+  <p class="note" style="margin-bottom:14px">Both move the headline off the photograph, so no photograph
+  can break them. They differ in how much of the picture you get.</p>
+  <div class="arms">
+    <div class="arm b">
+      <span class="lbl">Direction B</span>
+      <h3>Below the photo</h3>
+      <img src="img/directions/monarch-card-b-desktop.png" alt="The butterfly photograph whole and unobscured, with the four-line headline on the card's own black panel beneath it">
+      <p>400 &times; 375. Covers <b>0%</b>, keeps the photograph at full size and the composition intact.
+      108px taller than the ruled-out version.</p>
+      <a class="go" href="monarch-b.html">Open in the story</a>
+    </div>
+    <div class="arm">
+      <span class="lbl">Direction C</span>
+      <h3>Beside the photo</h3>
+      <img src="img/directions/monarch-card-c-desktop.png" alt="A small square crop of the butterfly photograph on the left with the badge and three-line headline stacked to its right">
+      <p>400 &times; 132. Covers 0% and takes the least room, but crops to a square, so a photograph
+      composed wide loses most of itself.</p>
+      <a class="go" href="monarch-c.html">Open in the story</a>
+    </div>
+  </div>
+
+  <h2>The same three on an easy story</h2>
+  <p class="note" style="margin-bottom:12px">On the whale story the headline is two lines and the
+  ruled-out version looks perfectly good. That is the trap, and it is why the hard story leads this
+  page.</p>
+  <table>
+    <tr><th>Story</th><th>Headline</th><th class="n">Ruled-out version covers</th><th>Open the three</th></tr>
+    <tr><td>Monarch butterfly</td><td>4 lines</td><td class="n"><b>74%</b></td>
+      <td><a href="monarch-a.html">A</a> &middot; <a href="monarch-b.html">B</a> &middot; <a href="monarch-c.html">C</a></td></tr>
+    <tr><td>How to speak whale</td><td>2 lines</td><td class="n">49%</td>
+      <td><a href="direction-a.html">A</a> &middot; <a href="direction-b.html">B</a> &middot; <a href="direction-c.html">C</a></td></tr>
+  </table>
+  <p class="note" style="margin-top:12px">Measured as the share of the photograph's height that the
+  headline's backdrop sits over, at 1440.</p>
+
+  <h2>Motion</h2>
+  <p class="note">There is none on arrival, deliberately. The BBC's own promo component, the closest
+  published equivalent to this unit, specifies no transition, transform or animation at all: the
+  interaction it defines is a click target stretched over the whole promo, not movement. Animating a
+  card into view in the middle of a paragraph interrupts the one thing the page exists for, and
+  <a href="https://www.w3.org/WAI/WCAG21/Understanding/animation-from-interactions">WCAG 2.3.3</a>
+  treats non-essential interaction motion as something a reader must be able to switch off.</p>
+  <p class="note" style="margin-top:10px">There is a hover and focus state, because a clickable card
+  that does not respond reads as an image. It raises the card 2px, deepens the shadow and underlines
+  the headline over 180ms. The lift sits inside a <code>prefers-reduced-motion: no-preference</code>
+  block, so a reader who has asked for less motion gets the shadow and the underline and no movement.
+  <code>:focus-within</code> carries the same state to the keyboard.</p>
+  <p class="note" style="margin-top:10px"><b>The same hover state goes on today's text line too.</b>
+  If only the card responds to the pointer, a difference in clicks cannot be read as a difference
+  between a photograph and a line of text, because two things changed.</p>
+
+  <h2>The two risks, answered honestly</h2>
+  <table>
+    <tr><th>Raised</th><th>Where it stands</th></tr>
+    <tr><td><b>A long headline will overrun the photograph</b></td>
+      <td>Half answered. The overrun is gone: the headline used to overhang by 31px on the whale and
+      65px on the lobster, and pinning it to the foot of the card put every line back on the
+      photograph. But on the butterfly story four lines of headline cover <b>74%</b> of the image, so
+      nothing overflows and the photograph is still lost. Direction A does not survive this story.</td></tr>
+    <tr><td><b>White text will not read on a bright photograph</b></td>
+      <td>Answered. Measured against the brightest pixel beneath the text, as W3C's failure technique
+      F83 requires. With the block's own scrim alone it was 1.63:1, a fail. With the card's backdrop it
+      is 5.92:1, clear of the 4.5:1 minimum.</td></tr>
+    <tr><td><b>A photograph whose subject sits under the text, such as a face</b></td>
+      <td><b>Open, and the butterfly is a version of it.</b> No scrim or blur fixes a focal point, and
+      no amount of contrast work puts a hidden subject back. Directions B and C remove the question
+      entirely, which is why they exist.</td></tr>
+  </table>
+
+  <h2>Where the block sits, and how big it is</h2>
+  <p class="note" style="margin-bottom:14px">These were measured on the first drawing of the card, the
+  one ruled out above. They are kept because what they show does not depend on where the headline
+  sits: the block stays in the same place in the article, the text still wraps beside it, and the
+  reader still meets it at the same depth. A card drawn to Direction B is 108px taller and otherwise
+  behaves the same.</p>
   <figure class="shot" style="margin:0 0 18px"><img src="img/09-whale-composite-desktop.png" alt="The text line above, the photograph card below, both on the whale article at desktop width, with their measured sizes">
     <figcaption>Desktop, 1440.</figcaption></figure>
   <div class="shots">
@@ -89,31 +191,31 @@
   </div>
 
   <h2>Side by side, three widths</h2>
-  <p class="note" style="margin-bottom:12px">Measured on <b>How to speak whale</b>, the story this block's own Related link points at. Page depth is Arm A / Arm B.</p>
+  <p class="note" style="margin-bottom:12px">Measured on <b>How to speak whale</b>, the story this block's own Related link points at. Page depth is today / the card.</p>
   <table>
-    <tr><th>Device</th><th class="n">Arm A</th><th class="n">Arm B</th><th class="n">Page depth</th></tr>
-    <tr><td>Desktop, 1440</td><td class="n">700 &times; 53</td><td class="n">400 &times; 329</td><td class="n">4.4% / 4.4%</td></tr>
-    <tr><td>iPad, 768</td><td class="n">700 &times; 53</td><td class="n">400 &times; 329</td><td class="n">13.6% / 13.5%</td></tr>
-    <tr><td>Galaxy S, 360</td><td class="n">328 &times; 72</td><td class="n">328 &times; 322</td><td class="n">10.4% / 10.2%</td></tr>
+    <tr><th>Device</th><th class="n">Today</th><th class="n">The card, first drawing</th><th class="n">Page depth</th></tr>
+    <tr><td>Desktop, 1440</td><td class="n">700 &times; 53</td><td class="n">400 &times; 267</td><td class="n">4.4% / 4.4%</td></tr>
+    <tr><td>iPad, 768</td><td class="n">700 &times; 53</td><td class="n">400 &times; 267</td><td class="n">13.6% / 13.5%</td></tr>
+    <tr><td>Galaxy S, 360</td><td class="n">328 &times; 72</td><td class="n">328 &times; 266</td><td class="n">10.4% / 10.2%</td></tr>
   </table>
-  <p class="note" style="margin-top:12px">Both arms start at the same point on the page, within 0.2 of a
+  <p class="note" style="margin-top:12px">Both start at the same point on the page, within 0.2 of a
   percentage point at every width. That is what lets the impression be counted when a reader reaches the block.</p>
 
   <h2>In the page</h2>
   <div class="shots">
     <figure class="shot"><img src="img/06-whale-desktop-before-zoomed-out.png" alt="The article at desktop width with the text line outlined in red">
-      <figcaption>Arm A, desktop. Outlined red.</figcaption></figure>
+      <figcaption>Today, desktop. Outlined red.</figcaption></figure>
     <figure class="shot"><img src="img/08-whale-desktop-after-zoomed-out.png" alt="The same article with the photograph card outlined in green and text wrapping beside it">
-      <figcaption>Arm B, desktop. Outlined green.</figcaption></figure>
+      <figcaption>The card, desktop. Outlined green. First drawing.</figcaption></figure>
     <figure class="shot"><img src="img/05-whale-galaxy-s-before-zoomed-in.png" alt="The text line on a phone">
-      <figcaption>Arm A, Galaxy S at 360.</figcaption></figure>
+      <figcaption>Today, Galaxy S at 360.</figcaption></figure>
     <figure class="shot"><img src="img/07-whale-galaxy-s-after-zoomed-in.png" alt="The card stacked full width on a phone">
-      <figcaption>Arm B, Galaxy S at 360.</figcaption></figure>
+      <figcaption>The card, Galaxy S at 360. First drawing.</figcaption></figure>
   </div>
 
-  <h2>See both arms in a story</h2>
+  <h2>The first drawing, in two stories</h2>
   <table>
-    <tr><th>Story</th><th>Arm A, today</th><th>Arm B, the card</th></tr>
+    <tr><th>Story</th><th>Today</th><th>The card, first drawing</th></tr>
     <tr><td>Cotton candy lobster<br><span style="font-size:12px;color:var(--grey)">an ordinary article</span></td>
       <td><a href="lobster-a.html">open</a></td><td><a href="lobster-b.html">open</a></td></tr>
     <tr><td>How to speak whale<br><span style="font-size:12px;color:var(--grey)">a scrollytelling feature, 1 of 21</span></td>
@@ -121,9 +223,11 @@
   </table>
 
   <h2>What is still open</h2>
-  <p class="note">Whether the test may use the archive as well as new stories. It does not need an
-  editor's pick to compare against, unlike the test already running on this block. New stories alone need
-  34 days to detect a 30% lift; with the archive, about ten.</p>
+  <p class="note">Which of the two surviving directions runs. Everything else is settled: the test
+  runs on new stories only, no backfill, and needs 35 days to detect a 30% lift at 19,800 readers per
+  Experience. That figure assumes two Experiences, today and one card. Adding a second card to the
+  test rather than choosing between them takes it to 52 days, and a third to 69, past the eight-week
+  stopping rule.</p>
 
   <footer><p class="note">Screenshots taken with Playwright at 360, 768 and 1440. The two story pages are
   short excerpts, linked back to the full articles on Northeastern Global News, shown only to place the

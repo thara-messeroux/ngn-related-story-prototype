@@ -1,13 +1,28 @@
-# Related story block, two ways
+# Related story block, three directions
 
 Every Northeastern Global News article has a related story in the middle. Right now, it's a line of grey text. What if we showed it as a photo card instead?
 
+The card can be drawn three ways, and the team picks one before the test runs. They differ in one thing: where the headline sits.
+
 **[Open the prototype](https://thara-messeroux.github.io/ngn-related-story-prototype/)** · **[Browse all 24 screenshots](img/)**
 
-| Story | Today | The card |
-| --- | --- | --- |
-| How to speak whale | [whale-a](https://thara-messeroux.github.io/ngn-related-story-prototype/whale-a.html) | [whale-b](https://thara-messeroux.github.io/ngn-related-story-prototype/whale-b.html) |
-| The blue lobster | [lobster-a](https://thara-messeroux.github.io/ngn-related-story-prototype/lobster-a.html) | [lobster-b](https://thara-messeroux.github.io/ngn-related-story-prototype/lobster-b.html) |
+| Direction | Headline sits | Size | Open on the whale story |
+| --- | --- | --- | --- |
+| A | on the photo | 400 x 267 | [direction-a](https://thara-messeroux.github.io/ngn-related-story-prototype/direction-a.html) |
+| B | below the photo | 400 x 351 | [direction-b](https://thara-messeroux.github.io/ngn-related-story-prototype/direction-b.html) |
+| C | beside the photo | 400 x 132 | [direction-c](https://thara-messeroux.github.io/ngn-related-story-prototype/direction-c.html) |
+
+Today's text line, for comparison: [whale-a](https://thara-messeroux.github.io/ngn-related-story-prototype/whale-a.html) and [lobster-a](https://thara-messeroux.github.io/ngn-related-story-prototype/lobster-a.html). The card as first built: [whale-b](https://thara-messeroux.github.io/ngn-related-story-prototype/whale-b.html) and [lobster-b](https://thara-messeroux.github.io/ngn-related-story-prototype/lobster-b.html).
+
+## What came out of review
+
+A headline on a photograph isn't safe on every photograph. Three things were raised. Two are answered with measurements, one isn't.
+
+| Raised | Where it stands |
+| --- | --- |
+| A long headline overruns the photo | Answered. It overhung by 31px on the whale and 65px on the lobster. Pinned to the foot of the card now, so every line lands on the photo. |
+| White text won't read on a bright photo | Answered. 1.63:1 with the scrim alone, 5.92:1 with the card's backdrop, against a 4.5:1 minimum. Measured against the brightest pixel under the text, as [W3C F83](https://www.w3.org/WAI/WCAG22/Techniques/failures/F83) requires. |
+| A photo with a face under the text | Open. No scrim fixes a focal point. B and C remove the question. |
 
 ![Before and after on the whale article: a line of grey text, then a photograph card badged RELATED at the same depth](img/09-whale-composite-desktop.png)
 
